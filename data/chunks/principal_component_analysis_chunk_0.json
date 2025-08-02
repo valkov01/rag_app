@@ -1,0 +1,7 @@
+{
+  "text": "Principal component analysis (PCA) is a linear dimensionality reduction technique with applications in exploratory data analysis, visualization and data preprocessing.\nThe data is linearly transformed onto a new coordinate system such that the directions (principal components) capturing the largest variation in the data can be easily identified.\nThe principal components of a collection of points in a real coordinate space are a sequence of \n  \n    \n      \n        p\n      \n    \n    {\\displaystyle p}\n  \n unit vectors, where the \n  \n    \n      \n        i\n      \n    \n    {\\displaystyle i}\n  \n-th vector is the direction of a line that best fits the data while being orthogonal to the first \n  \n    \n      \n        i\n        −\n        1\n      \n    \n    {\\displaystyle i-1}",
+  "metadata": {
+    "source": "principal_component_analysis.txt",
+    "chunk_id": 0
+  }
+}

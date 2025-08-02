@@ -1,0 +1,7 @@
+{
+  "text": "-th vector is the direction of a line that best fits the data while being orthogonal to the first \n  \n    \n      \n        i\n        −\n        1\n      \n    \n    {\\displaystyle i-1}\n  \n vectors. Here, a best-fitting line is defined as one that minimizes the average squared perpendicular distance from the points to the line. These directions (i.e., principal components) constitute an orthonormal basis in which different individual dimensions of the data are linearly uncorrelated.",
+  "metadata": {
+    "source": "principal_component_analysis.txt",
+    "chunk_id": 1
+  }
+}

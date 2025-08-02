@@ -1,0 +1,5 @@
+faiss-cpu
+openai
+langchain==0.1.17
+python-dotenv
+streamlit
